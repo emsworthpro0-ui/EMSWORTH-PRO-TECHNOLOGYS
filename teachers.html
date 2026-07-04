@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Teachers System</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    background:#FFD700;
+    color:black;
+    padding:20px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.container{
+    padding:20px;
+}
+
+.form-box{
+    background:#1b1b1b;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+input{
+    width:30%;
+    padding:10px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 15px;
+    background:#FFD700;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:white;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th, td{
+    border:1px solid #444;
+    padding:10px;
+}
+
+th{
+    background:#FFD700;
+    color:black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+👨‍🏫 TEACHERS MANAGEMENT SYSTEM
+</header>
+
+<div class="container">
+
+<!-- FORM -->
+<div class="form-box">
+    <input id="tname" type="text" placeholder="Teacher Name">
+    <input id="subject" type="text" placeholder="Subject">
+    <button onclick="addTeacher()">Add Teacher</button>
+</div>
+
+<!-- TABLE -->
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Subject</th>
+        </tr>
+    </thead>
+
+    <tbody id="teacherTable">
+        <tr>
+            <td>1</td>
+            <td>Mr. John</td>
+            <td>Mathematics</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Ms. Grace</td>
+            <td>English</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+
+<a href="dashboard.html">
+    <button>⬅ Back</button>
+</a>
+
+</div>
+
+<script>
+let count = 3;
+
+function addTeacher(){
+    let name = document.getElementById("tname").value;
+    let subject = document.getElementById("subject").value;
+
+    if(name === "" || subject === ""){
+        alert("Fill all fields");
+        return;
+    }
+
+    let table = document.getElementById("teacherTable");
+
+    let row = table.insertRow();
+
+    row.innerHTML = `
+        <td>${count++}</td>
+        <td>${name}</td>
+        <td>${subject}</td>
+    `;
+
+    document.getElementById("tname").value = "";
+    document.getElementById("subject").value = "";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inventory Dashboard</title>
+
+<style>
+
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+padding:30px;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+text-align:center;
+}
+
+button{
+padding:12px 20px;
+background:#FFD700;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+h1{
+color:#FFD700;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>📦 Inventory Dashboard</h1>
+
+<p>Inventory Management Demo</p>
+
+<div class="container">
+
+<div class="card">
+<h2>📦 Products</h2>
+
+<a href="products.html">
+<button>Open</button>
+</a>
+
+</div>
+
+<div class="card">
+<h2>🚚 Suppliers</h2>
+
+<a href="suppliers.html">
+<button>Open</button>
+</a>
+
+</div>
+
+<div class="card">
+<h2>📊 Stock</h2>
+
+<a href="stock.html">
+<button>Open</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

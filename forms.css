@@ -1,0 +1,31 @@
+.main{
+    margin-left:270px;
+    padding:30px;
+}
+
+input{
+    padding:12px;
+    border-radius:8px;
+    border:none;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#1e293b;
+}
+
+th{
+    background:#FFD700;
+    color:black;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #333;
+    text-align:center;
+}
+
+tr:hover{
+    background:#2b3b52;
+}
